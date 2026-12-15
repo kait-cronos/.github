@@ -31,6 +31,9 @@ KAIT-CRONOSは、[神奈川工科大学（KAIT）](https://www.kait.jp/)の超�
 - CLI管理： 設定と監視のためのインタラクティブコマンドラインインターフェース
 - マルチスレッド： コア別ワーカーによる協調スレッドモデル
 
+## 報告
+- 2026/11/15--20: SC26 (SuperComputing) Cicago, IL: **デモ実験報告** [pdf](kait-cronos-sdplane-SC26-report.pdf)
+
 ## 研究チーム
 
 **研究代表者:** 丸山充特命教授
